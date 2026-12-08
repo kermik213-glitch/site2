@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клубные карты — ТАЙГА АТЛЕТИКА</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="brand">
+                <span class="brand__mark">Т</span>
+                <span class="brand__text">ТАЙГА<span>АТЛЕТИКА</span></span>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="zones.html" class="nav__link">Пространства</a></li>
+                    <li><a href="schedule.html" class="nav__link">Расписание</a></li>
+                    <li><a href="cards.html" class="nav__link active">Карты</a></li>
+                    <li><a href="trainers.html" class="nav__link">Команда</a></li>
+                </ul>
+            </nav>
+
+            <a href="schedule.html" class="btn btn--dark">Гостевой визит</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <strong>Клубные карты</strong>
+        </nav>
+
+        <section id="cards" class="section">
+            <div class="section-head">
+                <span class="section-tag">АБОНЕМЕНТЫ</span>
+                <h1 class="section-title">Клубные карты</h1>
+            </div>
+
+            <div class="tariffs-grid">
+                <article class="tariff">
+                    <div class="tariff__name">СТАРТ • 1 МЕСЯЦ</div>
+                    <div class="tariff__price">4 500 ₽ <span>/ мес</span></div>
+                    <ul class="tariff__list">
+                        <li>Безлимит в тренажерный зал</li>
+                        <li>Групповые программы по расписанию</li>
+                        <li>Финская сауна и хаммам</li>
+                        <li>1 вводный инструктаж</li>
+                    </ul>
+                    <a href="#modal-card" class="btn btn--outline btn--full">Оформить карту</a>
+                </article>
+
+                <article class="tariff tariff--hit">
+                    <div class="tariff__ribbon">ХИТ СЕЗОНА</div>
+                    <div class="tariff__name">ТАЙГА 24/7 • 12 МЕСЯЦЕВ</div>
+                    <div class="tariff__price">2 900 ₽ <span>/ мес</span></div>
+                    <ul class="tariff__list">
+                        <li>Круглосуточный доступ во все зоны</li>
+                        <li>Кедровая баня, хаммам и купель +8 °C</li>
+                        <li>60 дней заморозки абонемента</li>
+                        <li>3 персональные тренировки с тренером</li>
+                    </ul>
+                    <a href="#modal-card" class="btn btn--accent btn--full">Забронировать по акции</a>
+                </article>
+
+                <article class="tariff">
+                    <div class="tariff__name">ДНЕВНОЙ • 6 МЕСЯЦЕВ</div>
+                    <div class="tariff__price">3 400 ₽ <span>/ мес</span></div>
+                    <ul class="tariff__list">
+                        <li>Вход в клуб с 07:00 до 17:00</li>
+                        <li>Тренажерный зал и кардио-линия</li>
+                        <li>Доступ в банный SPA-комплекс</li>
+                        <li>30 дней заморозки карты</li>
+                    </ul>
+                    <a href="#modal-card" class="btn btn--outline btn--full">Оформить карту</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div>
+                <strong>ТАЙГА АТЛЕТИКА</strong>
+                <p>г. Новосибирск, Красный проспект, 85 • Ежедневно 24/7</p>
+            </div>
+            <div class="footer__links">
+                <a href="index.html">Главная</a>
+                <a href="zones.html">Пространства</a>
+                <a href="schedule.html">Расписание</a>
+                <a href="trainers.html">Команда</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal-card" class="toast">
+        <div>
+            <strong>Заявка на карту принята</strong>
+            <span>Менеджер клуба свяжется с вами в течение 5 минут.</span>
+        </div>
+        <a href="#cards" class="toast__close" aria-label="Закрыть">✕</a>
+    </div>
+
+</body>
+</html>

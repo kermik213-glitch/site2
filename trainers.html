@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тренерский состав — ТАЙГА АТЛЕТИКА</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="brand">
+                <span class="brand__mark">Т</span>
+                <span class="brand__text">ТАЙГА<span>АТЛЕТИКА</span></span>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="zones.html" class="nav__link">Пространства</a></li>
+                    <li><a href="schedule.html" class="nav__link">Расписание</a></li>
+                    <li><a href="cards.html" class="nav__link">Карты</a></li>
+                    <li><a href="trainers.html" class="nav__link active">Команда</a></li>
+                </ul>
+            </nav>
+
+            <a href="schedule.html" class="btn btn--dark">Гостевой визит</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <strong>Команда тренеров</strong>
+        </nav>
+
+        <section id="trainers" class="section">
+            <div class="section-head">
+                <span class="section-tag">НАСТАВНИКИ</span>
+                <h1 class="section-title">Тренерский состав</h1>
+            </div>
+            
+             <div class="team-grid">
+                <a href="#bio-gromov" class="coach">
+                    <img src="gromov.jpg" alt="Алексей Громов" class="coach__photo">
+                    <div class="coach__body">
+                        <span class="coach__role">Мастер-тренер • Стаж 11 лет</span>
+                        <h3>Алексей Громов</h3>
+                        <p>Мастер спорта по пауэрлифтингу. Специализация: силовой тренинг и набор мышечной массы.</p>
+                        <span class="coach__more">Открыть биографию →</span>
+                    </div>
+                </a>
+
+                <a href="#bio-morozov" class="coach">
+                    <img src="morozov.jpg" alt="Артем Морозов" class="coach__photo">
+                    <div class="coach__body">
+                        <span class="coach__role">Кроссфит &amp; HIIT • Стаж 8 лет</span>
+                        <h3>Артем Морозов</h3>
+                        <p>Сертифицированный тренер по функциональному многоборью и подготовке к триатлону.</p>
+                        <span class="coach__more">Открыть биографию →</span>
+                    </div>
+                </a>
+
+                <a href="#bio-kedrova" class="coach">
+                    <img src="kedrova.jpg" alt="Марина Кедрова" class="coach__photo">
+                    <div class="coach__body">
+                        <span class="coach__role">Йога &amp; Пилатес • Стаж 9 лет</span>
+                        <h3>Марина Кедрова</h3>
+                        <p>Эксперт по мобильности суставов, аэройоге в гамаках и восстановлению позвоночника.</p>
+                        <span class="coach__more">Открыть биографию →</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div>
+                <strong>ТАЙГА АТЛЕТИКА</strong>
+                <p>г. Новосибирск, Красный проспект, 85 • Ежедневно 24/7</p>
+            </div>
+            <div class="footer__links">
+                <a href="index.html">Главная</a>
+                <a href="zones.html">Пространства</a>
+                <a href="schedule.html">Расписание</a>
+                <a href="cards.html">Клубные карты</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальные окна биографий (:target) -->
+    <div id="bio-gromov" class="bio-modal">
+        <a href="#trainers" class="bio-modal__backdrop" aria-label="Закрыть"></a>
+        <div class="bio-modal__card">
+            <a href="#trainers" class="bio-modal__close" aria-label="Закрыть">✕</a>
+            <div class="bio-modal__header">
+                <img src="gromov.jpg" alt="Алексей Громов" class="bio-modal__photo">
+                <div>
+                    <span class="coach__role">Мастер-тренер • Стаж 11 лет</span>
+                    <h3>Алексей Громов</h3>
+                    <p class="bio-modal__edu">Выпускник НГПУ (факультет физической культуры). Мастер спорта России по пауэрлифтингу (IPF).</p>
+                </div>
+            </div>
+            <p class="bio-modal__text">
+                Провел более 6 500 персональных тренировок. Специализируется на безопасной постановке техники базовых движений, гипертрофии мышц и силовом кондиционировании. Подготовил 14 призеров региональных соревнований.
+            </p>
+            <div class="bio-modal__footer">
+                <a href="schedule.html" class="btn btn--accent">Записаться на тренировку</a>
+                <a href="#trainers" class="btn btn--outline">Закрыть</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="bio-morozov" class="bio-modal">
+        <a href="#trainers" class="bio-modal__backdrop" aria-label="Закрыть"></a>
+        <div class="bio-modal__card">
+            <a href="#trainers" class="bio-modal__close" aria-label="Закрыть">✕</a>
+            <div class="bio-modal__header">
+               <img src="morozov.jpg" alt="Артем Морозов" class="bio-modal__photo">
+                <div>
+                    <span class="coach__role">Кроссфит &amp; HIIT • Стаж 8 лет</span>
+                    <h3>Артем Морозов</h3>
+                    <p class="bio-modal__edu">Сертифицированный инструктор CrossFit Level 2 Trainer. Финишер полумарафонов и гонок «Стальной характер».</p>
+                </div>
+            </div>
+            <p class="bio-modal__text">
+                Разрабатывает высокоинтенсивные функциональные комплексы для развития взрывной силы, выносливости и координации. Помогает атлетам любого уровня подготовиться к забегам с препятствиями.
+            </p>
+            <div class="bio-modal__footer">
+                <a href="schedule.html" class="btn btn--accent">Записаться на тренировку</a>
+                <a href="#trainers" class="btn btn--outline">Закрыть</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="bio-kedrova" class="bio-modal">
+        <a href="#trainers" class="bio-modal__backdrop" aria-label="Закрыть"></a>
+        <div class="bio-modal__card">
+            <a href="#trainers" class="bio-modal__close" aria-label="Закрыть">✕</a>
+            <div class="bio-modal__header">
+               <img src="kedrova.jpg" alt="Марина Кедрова" class="bio-modal__photo">
+                <div>
+                    <span class="coach__role">Йога &amp; Пилатес • Стаж 9 лет</span>
+                    <h3>Марина Кедрова</h3>
+                    <p class="bio-modal__edu">Сертифицированный преподаватель Хатха-йоги (RYT-500) и реабилитационного пилатеса Polestar Pilates.</p>
+                </div>
+            </div>
+            <p class="bio-modal__text">
+                Специализируется на мягком восстановлении подвижности позвоночника, работе с глубокими мышцами кора и снятии стресса после силовых нагрузок. Ведет авторские классы по аэройоге в гамаках.
+            </p>
+            <div class="bio-modal__footer">
+                <a href="schedule.html" class="btn btn--accent">Записаться на тренировку</a>
+                <a href="#trainers" class="btn btn--outline">Закрыть</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

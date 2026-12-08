@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание занятий — ТАЙГА АТЛЕТИКА</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="brand">
+                <span class="brand__mark">Т</span>
+                <span class="brand__text">ТАЙГА<span>АТЛЕТИКА</span></span>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="zones.html" class="nav__link">Пространства</a></li>
+                    <li><a href="schedule.html" class="nav__link active">Расписание</a></li>
+                    <li><a href="cards.html" class="nav__link">Карты</a></li>
+                    <li><a href="trainers.html" class="nav__link">Команда</a></li>
+                </ul>
+            </nav>
+
+            <a href="cards.html" class="btn btn--dark">Купить карту</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <strong>Расписание и запись</strong>
+        </nav>
+
+        <input type="radio" name="sched" id="s-power" class="sr-radio" checked>
+        <input type="radio" name="sched" id="s-cross" class="sr-radio">
+        <input type="radio" name="sched" id="s-yoga" class="sr-radio">
+        <input type="radio" name="sched" id="s-box" class="sr-radio">
+
+        <section id="schedule" class="section">
+            <div class="section-head section-head--row">
+                <div>
+                    <span class="section-tag">ОНЛАЙН-ЗАПИСЬ</span>
+                    <h1 class="section-title">Расписание на сегодня</h1>
+                </div>
+                <div class="tabs-bar">
+                    <label for="s-power" class="tab-pill">Силовой тренинг</label>
+                    <label for="s-cross" class="tab-pill">Кроссфит</label>
+                    <label for="s-yoga" class="tab-pill">Йога &amp; Пилатес</label>
+                    <label for="s-box" class="tab-pill">Бокс</label>
+                </div>
+            </div>
+
+            <div class="schedule-grid">
+                <div class="schedule-board">
+                    <div class="sched-group group-power">
+                        <div class="sched-item">
+                            <span class="sched-item__time">09:00</span>
+                            <div class="sched-item__info">
+                                <strong>TOTAL BODY POWER</strong>
+                                <span>Зал №1 • Алексей Громов</span>
+                            </div>
+                            <span class="seats seats--ok">6 мест</span>
+                            <a href="#modal-book" class="btn btn--outline btn--sm">Записаться</a>
+                        </div>
+                        <div class="sched-item">
+                            <span class="sched-item__time">13:30</span>
+                            <div class="sched-item__info">
+                                <strong>ЗДОРОВАЯ СПИНА &amp; CORE</strong>
+                                <span>Зал №2 • Елена Соколова</span>
+                            </div>
+                            <span class="seats seats--ok">4 места</span>
+                            <a href="#modal-book" class="btn btn--outline btn--sm">Записаться</a>
+                        </div>
+                        <div class="sched-item">
+                            <span class="sched-item__time">19:00</span>
+                            <div class="sched-item__info">
+                                <strong>PUMP IRON (ШТАНГИ)</strong>
+                                <span>Зал №1 • Дмитрий Верещагин</span>
+                            </div>
+                            <span class="seats seats--hot">2 места</span>
+                            <a href="#modal-book" class="btn btn--accent btn--sm">Записаться</a>
+                        </div>
+                    </div>
+
+                    <div class="sched-group group-cross">
+                        <div class="sched-item">
+                            <span class="sched-item__time">10:30</span>
+                            <div class="sched-item__info">
+                                <strong>METCON WOD</strong>
+                                <span>Кроссфит-арена • Артем Морозов</span>
+                            </div>
+                            <span class="seats seats--ok">5 мест</span>
+                            <a href="#modal-book" class="btn btn--outline btn--sm">Записаться</a>
+                        </div>
+                        <div class="sched-item">
+                            <span class="sched-item__time">18:30</span>
+                            <div class="sched-item__info">
+                                <strong>TABATA EXTREME 45</strong>
+                                <span>Кроссфит-арена • Артем Морозов</span>
+                            </div>
+                            <span class="seats seats--hot">1 место</span>
+                            <a href="#modal-book" class="btn btn--accent btn--sm">Записаться</a>
+                        </div>
+                    </div>
+
+                    <div class="sched-group group-yoga">
+                        <div class="sched-item">
+                            <span class="sched-item__time">08:30</span>
+                            <div class="sched-item__info">
+                                <strong>ХАТХА-ЙОГА: УТРЕННИЙ ПОТОК</strong>
+                                <span>Студия баланса • Марина Кедрова</span>
+                            </div>
+                            <span class="seats seats--ok">7 мест</span>
+                            <a href="#modal-book" class="btn btn--outline btn--sm">Записаться</a>
+                        </div>
+                        <div class="sched-item">
+                            <span class="sched-item__time">20:00</span>
+                            <div class="sched-item__info">
+                                <strong>АЭРОЙОГА В ГАМАКАХ</strong>
+                                <span>Студия баланса • Марина Кедрова</span>
+                            </div>
+                            <span class="seats seats--hot">2 места</span>
+                            <a href="#modal-book" class="btn btn--accent btn--sm">Записаться</a>
+                        </div>
+                    </div>
+
+                    <div class="sched-group group-box">
+                        <div class="sched-item">
+                            <span class="sched-item__time">12:00</span>
+                            <div class="sched-item__info">
+                                <strong>КЛАССИЧЕСКИЙ БОКС</strong>
+                                <span>Ринг-зона • Руслан Таймыров</span>
+                            </div>
+                            <span class="seats seats--ok">6 мест</span>
+                            <a href="#modal-book" class="btn btn--outline btn--sm">Записаться</a>
+                        </div>
+                        <div class="sched-item">
+                            <span class="sched-item__time">19:30</span>
+                            <div class="sched-item__info">
+                                <strong>МУАЙ-ТАЙ И УДАРНАЯ ТЕХНИКА</strong>
+                                <span>Ринг-зона • Руслан Таймыров</span>
+                            </div>
+                            <span class="seats seats--hot">3 места</span>
+                            <a href="#modal-book" class="btn btn--accent btn--sm">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="guest-box">
+                    <span class="guest-box__badge">БЕСПЛАТНО</span>
+                    <h3>Гостевой визит на целый день</h3>
+                    <p>Оцените тренажерный зал, сходите на групповое занятие и отдохните в кедровой парной.</p>
+                    <form class="guest-form" action="#modal-book">
+                        <div class="field">
+                            <label for="g-name">Ваше имя</label>
+                            <input type="text" id="g-name" placeholder="Александр">
+                        </div>
+                        <div class="field">
+                            <label for="g-phone">Телефон</label>
+                            <input type="tel" id="g-phone" placeholder="+7 (999) 123-45-67">
+                        </div>
+                        <a href="#modal-book" class="btn btn--accent btn--full">Получить пропуск 0 ₽</a>
+                    </form>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div>
+                <strong>ТАЙГА АТЛЕТИКА</strong>
+                <p>г. Новосибирск, Красный проспект, 85 • Ежедневно 24/7</p>
+            </div>
+            <div class="footer__links">
+                <a href="index.html">Главная</a>
+                <a href="zones.html">Пространства</a>
+                <a href="cards.html">Клубные карты</a>
+                <a href="trainers.html">Команда</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal-book" class="toast">
+        <div>
+            <strong>Вы записаны на тренировку!</strong>
+            <span>Код гостевого пропуска отправлен в СМС.</span>
+        </div>
+        <a href="#schedule" class="toast__close" aria-label="Закрыть">✕</a>
+    </div>
+
+</body>
+</html>
